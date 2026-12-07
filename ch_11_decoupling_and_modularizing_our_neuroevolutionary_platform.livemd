@@ -536,8 +536,8 @@ Two source mutation-count policies become explicit functions:
 
 $$
 \begin{aligned}
-K&\sim\operatorname{UniformInteger}\!\left(1,\max(1,\operatorname{round}(n^p))\right),\\
-K&=\max(1,\operatorname{round}(mn)).
+K&\sim\mathrm{UniformInteger}\!\left(1,\max(1,\mathrm{round}(n^p))\right),\\
+K&=\max(1,\mathrm{round}(mn)).
 \end{aligned}
 $$
 
@@ -813,7 +813,7 @@ initial jobs concurrently and responds to each completed job.
 
 ### 11.4.4 Creating the Selection Algorithm Module
 
-For a generational run, **competition** first makes the top $\operatorname{round}(N/2)$
+For a generational run, **competition** first makes the top $\mathrm{round}(N/2)$
 candidates eligible, with at least one. A parent survives only if its final
 slot allocation is positive.
 Its reproductive weight is $F_i/n_i$, where $F_i$ is raw fitness and $n_i$ is
@@ -1559,7 +1559,7 @@ end
 Patience is either constant or depends on recently changed neurons/weights:
 
 $$
-M=20+\operatorname{clip}\!\left(\operatorname{round}(Q^p),0,100\right),
+M=20+\mathrm{clip}\!\left(\mathrm{round}(Q^p),0,100\right),
 $$
 
 where $Q$ is the neuron or weight count among neurons aged at most three.
