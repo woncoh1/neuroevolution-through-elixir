@@ -536,7 +536,7 @@ Two source mutation-count policies become explicit functions:
 
 $$
 \begin{aligned}
-K&\sim\mathrm{UniformInteger}\!\left(1,\max(1,\mathrm{round}(n^p))\right),\\
+K&\sim\mathrm{UniformInteger}\left(1,\max(1,\mathrm{round}(n^p))\right),\\
 K&=\max(1,\mathrm{round}(mn)).
 \end{aligned}
 $$
@@ -1559,7 +1559,7 @@ end
 Patience is either constant or depends on recently changed neurons/weights:
 
 $$
-M=20+\mathrm{clip}\!\left(\mathrm{round}(Q^p),0,100\right),
+M=20+\mathrm{clip}\left(\mathrm{round}(Q^p),0,100\right),
 $$
 
 where $Q$ is the neuron or weight count among neurons aged at most three.
